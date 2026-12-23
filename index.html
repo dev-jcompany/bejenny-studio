@@ -1,0 +1,859 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>BEJENNY Studio — 카페24 전용 프리미엄·라이트 스킨 스튜디오</title>
+  <meta name="description" content="코드 수정 0줄. 카페24 관리자에서 바로 쓰는 프리미엄·라이트 스킨. 실제 라이브 데모로 먼저 확인하고, 기본 세팅·1:1 맞춤 제작까지 문의하세요." />
+  <meta property="og:title" content="BEJENNY Studio — 카페24 스킨 쇼룸 &amp; 제작문의" />
+  <meta property="og:description" content="프리미엄 9종 · 라이트 6종 · 글로벌 1종. 판매중 13종의 실제 라이브 데모로 비교하고 제작문의 게시판에서 바로 문의하세요." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#showroom">본문으로 건너뛰기</a>
+
+  <!-- ============================== HEADER ============================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="logo" href="#top" aria-label="BEJENNY Studio 홈으로">
+        <span class="logo-word">BEJENNY</span><span class="logo-sub">STUDIO</span>
+      </a>
+
+      <nav class="main-nav" id="primaryNav" aria-label="주요 메뉴">
+        <a href="#showroom" class="nav-link">스킨 쇼룸</a>
+        <a href="#compare" class="nav-link">라인 비교</a>
+        <a href="#guide" class="nav-link">수정 가이드</a>
+        <a href="#board" class="nav-link">제작문의</a>
+        <a href="#faq" class="nav-link">FAQ</a>
+        <button class="btn btn--primary btn--sm nav-cta" type="button" data-open-inquiry="맞춤 제작">제작 문의</button>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="primaryNav" aria-label="메뉴 열기">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ============================== HERO ============================== -->
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">CAFE24 DESIGN STUDIO</p>
+          <h1 id="heroTitle">코드 수정 <span class="accent">0줄</span>,<br />카페24 관리자에서<br />바로 쓰는 스킨</h1>
+          <p class="lead">BEJENNY Studio는 카페24 쇼핑몰 전용 프리미엄·라이트 스킨을 직접 제작합니다. 실제 라이브 데모로 먼저 확인하고, 구매·기본 세팅·맞춤 제작까지 문의하세요.</p>
+
+          <div class="hero-badges" aria-label="판매 현황">
+            <span class="pill pill--live"><i aria-hidden="true"></i>판매중 13종</span>
+            <span class="pill pill--review">출시 예정 2종</span>
+            <span class="pill">총 라인업 15종+</span>
+          </div>
+
+          <div class="hero-actions">
+            <a class="btn btn--primary" href="#showroom">스킨 둘러보기</a>
+            <button class="btn btn--ghost" type="button" data-open-inquiry="맞춤 제작">맞춤 제작 문의</button>
+          </div>
+
+          <ul class="hero-points">
+            <li>HTML 없이 클릭으로 수정</li>
+            <li>1도메인 1라이선스</li>
+            <li>실제 라이브 데모 13종</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <figure class="hero-shot hero-shot--main">
+            <img src="assets/thumbs/light01.jpg" alt="" width="800" height="500" />
+          </figure>
+          <figure class="hero-shot hero-shot--sub">
+            <img src="assets/thumbs/maison.jpg" alt="" width="800" height="500" />
+          </figure>
+          <div class="hero-float hero-float--top"><span class="dot"></span>Light 01 · 판매중</div>
+          <div class="hero-float hero-float--bottom"><strong>20만 원~</strong><span>즉시 사용형 Light 라인</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== SHOWROOM ============================== -->
+    <section class="section" id="showroom" aria-labelledby="showroomTitle">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">SKIN SHOWROOM</p>
+            <h2 id="showroomTitle">업종에 맞는 스킨을<br />실제 데모로 먼저 확인하세요</h2>
+          </div>
+          <p class="section-desc">프리미엄 9종 · 라이트 6종 · 글로벌까지 총 16종(판매중 13종 · 출시 예정 2종). 카드의 <strong>라이브 데모 보기</strong>를 누르면 새 창에서 실제 쇼핑몰이 열립니다.</p>
+        </div>
+
+        <div class="chip-row" id="showroomChips" role="group" aria-label="스킨 필터">
+          <button class="chip is-active" type="button" data-filter="all" data-label="전체" aria-pressed="true">전체</button>
+          <button class="chip" type="button" data-filter="premium" data-label="프리미엄" aria-pressed="false">프리미엄 (22만)</button>
+          <button class="chip" type="button" data-filter="light" data-label="라이트" aria-pressed="false">라이트 (20만)</button>
+          <button class="chip" type="button" data-filter="fashion" data-label="패션·뷰티" aria-pressed="false">패션·뷰티</button>
+          <button class="chip" type="button" data-filter="food" data-label="푸드·카페" aria-pressed="false">푸드·카페</button>
+          <button class="chip" type="button" data-filter="living" data-label="리빙" aria-pressed="false">리빙</button>
+          <button class="chip" type="button" data-filter="pet" data-label="펫" aria-pressed="false">펫</button>
+          <button class="chip" type="button" data-filter="digital" data-label="디지털·레저" aria-pressed="false">디지털·레저</button>
+          <button class="chip" type="button" data-filter="global" data-label="글로벌" aria-pressed="false">글로벌</button>
+        </div>
+
+        <p class="result-count" id="showroomCount" aria-live="polite">전체 16개 스킨</p>
+
+        <div class="skin-grid" id="skinGrid">
+          <!-- ===== PREMIUM 9 ===== -->
+          <article class="skin-card" data-tags="premium fashion" data-status="sale">
+            <div class="skin-thumb">
+              <img src="assets/thumbs/studio.jpg" alt="BEJENNY Studio 스킨 데모 메인 화면" width="800" height="500" loading="lazy" />
+              <span class="badge badge--sale">판매중</span>
+              <span class="line-tag">PREMIUM</span>
+            </div>
+            <div class="skin-body">
+              <div class="skin-meta"><span class="cat">패션의류</span><span class="code">PTMD879567</span></div>
+              <h3>BEJENNY Studio</h3>
+              <p class="skin-price">220,000원 <span class="price-note">기본 세팅 260,000원 옵션</span></p>
+              <ul class="skin-features">
+                <li>AI Concierge 스타일링 블록</li>
+                <li>Shop by Goal 가로 스와이프</li>
+                <li>룩북 · 9:16 릴스 섹션</li>
+              </ul>
+              <a class="btn btn--dark btn--full" href="https://ecudemo409801.cafe24.com/" target="_blank" rel="noopener noreferrer">라이브 데모 보기 <span class="ext" aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="skin-card" data-tags="premium fashion" data-status="sale">
+            <div class="skin-thumb">
+              <img src="assets/thumbs/pure.jpg" alt="BEJENNY Pure 스킨 데모 메인 화면" width="800" height="500" loading="lazy" />
+              <span class="badge badge--sale">판매중</span>
+              <span class="line-tag">PREMIUM</span>
+            </div>
+            <div class="skin-body">
+              <div class="skin-meta"><span class="cat">뷰티 · 화장품</span><span class="code">PTMD884470</span></div>
+              <h3>BEJENNY Pure</h3>
+              <p class="skin-price">220,000원 <span class="price-note">기본 세팅 260,000원 옵션</span></p>
+              <ul class="skin-features">
+                <li>클리니컬 랩 무드</li>
+                <li>피부 타입별 루틴 섹션</li>
+                <li>인스타그램 쇼핑 위젯 연동</li>
+              </ul>
+              <a class="btn btn--dark btn--full" href="https://ecudemo409800.cafe24.com/" target="_blank" rel="noopener noreferrer">라이브 데모 보기 <span class="ext" aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="skin-card" data-tags="premium living" data-status="sale">
+            <div class="skin-thumb">
+              <img src="assets/thumbs/maison.jpg" alt="BEJENNY Maison 스킨 데모 메인 화면" width="800" height="500" loading="lazy" />
+              <span class="badge badge--sale">판매중</span>
+              <span class="line-tag">PREMIUM</span>
+            </div>
+            <div class="skin-body">
+              <div class="skin-meta"><span class="cat">홈인테리어</span><span class="code">PTMD884510</span></div>
+              <h3>BEJENNY Maison</h3>
+              <p class="skin-price">220,000원 <span class="price-note">기본 세팅 260,000원 옵션</span></p>
+              <ul class="skin-features">
+                <li>웜 리넨 톤 에디토리얼</li>
+                <li>공간별 컬렉션 진열</li>
+                <li>룩북 · 릴스 섹션</li>
+              </ul>
+              <a class="btn btn--dark btn--full" href="https://ecudemo416484.cafe24.com/" target="_blank" rel="noopener noreferrer">라이브 데모 보기 <span class="ext" aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="skin-card" data-tags="premium digital" data-status="sale">
+            <div class="skin-thumb">
+              <img src="assets/thumbs/volt.jpg" alt="BEJENNY Volt 스킨 데모 메인 화면" width="800" height="500" loading="lazy" />
+              <span class="badge badge--sale">판매중</span>
+              <span class="line-tag">PREMIUM</span>
+            </div>
+            <div class="skin-body">
+              <div class="skin-meta"><span class="cat">디지털 · 가전</span><span class="code">PTMD884500</span></div>
+              <h3>BEJENNY Volt</h3>
+              <p class="skin-price">220,000원 <span class="price-note">기본 세팅 260,000원 옵션</span></p>
+              <ul class="skin-features">
+                <li>다크 테크 무드</li>
+                <li>스티키 구매박스 · 스펙 강조</li>
+                <li>메가 메뉴 대응</li>
+              </ul>
+              <a class="btn btn--dark btn--full" href="https://ecudemo416485.cafe24.com/" target="_blank" rel="noopener noreferrer">라이브 데모 보기 <span class="ext" aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="skin-card" data-tags="premium food" data-status="sale">
+            <div class="skin-thumb">
+              <img src="assets/thumbs/roast.jpg" alt="BEJENNY Roast 스킨 데모 메인 화면" width="800" height="500" loading="lazy" />
+              <span class="badge badge--sale">판매중</span>
+              <span class="line-tag">PREMIUM</span>
+            </div>
+            <div class="skin-body">
+              <div class="skin-meta"><span class="cat">푸드 · 커피</span><span class="code">PTMD884499</span></div>
+              <h3>BEJENNY Roast</h3>
+              <p class="skin-price">220,000원 <span class="price-note">기본 세팅 260,000원 옵션</span></p>
+              <ul class="skin-features">
+                <li>로스터리 세리프 무드</li>
+                <li>원두 · 디저트 진열 특화</li>
+                <li>기프트 세트 섹션</li>
+              </ul>
+              <a class="btn btn--dark btn--full" href="https://ecudemo416486.cafe24.com/" target="_blank" rel="noopener noreferrer">라이브 데모 보기 <span class="ext" aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="skin-card" data-tags="premium digital" data-status="sale">
+            <div class="skin-thumb">
+              <img src="assets/thumbs/ridge.jpg" alt="BEJENNY Ridge 스킨 데모 메인 화면" width="800" height="500" loading="lazy" />
+              <span class="badge badge--sale">판매중</span>
+              <span class="line-tag">PREMIUM</span>
+            </div>
+            <div class="skin-body">
+              <div class="skin-meta"><span class="cat">스포츠 · 레저</span><span class="code">PTMD884511</span></div>
+              <h3>BEJENNY Ridge</h3>
+              <p class="skin-price">220,000원 <span class="price-note">기본 세팅 260,000원 옵션</span></p>
+              <ul class="skin-features">
+                <li>아웃도어 풀블리드 히어로</li>
+                <li>기어 카테고리 진열</li>
+                <li>기능성 컬러 포인트</li>
+              </ul>
+              <a class="btn btn--dark btn--full" href="https://ecudemo416487.cafe24.com/" target="_blank" rel="noopener noreferrer">라이브 데모 보기 <span class="ext" aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="skin-card" data-tags="premium fashion" data-status="sale">
+            <div class="skin-thumb">
+              <img src="assets/thumbs/lumiere.jpg" alt="BEJENNY Lumière 스킨 데모 메인 화면" width="800" height="500" loading="lazy" />
+              <span class="badge badge--sale">판매중</span>
+              <span class="line-tag">PREMIUM</span>
+            </div>
+            <div class="skin-body">
+              <div class="skin-meta"><span class="cat">패션잡화</span><span class="code">PTMD884512</span></div>
+              <h3>BEJENNY Lumière</h3>
+              <p class="skin-price">220,000원 <span class="price-note">기본 세팅 260,000원 옵션</span></p>
+              <ul class="skin-features">
+                <li>주얼리 클로즈업 무드</li>
+                <li>미니멀 2단 헤더</li>
+                <li>컬렉션 룩북</li>
+              </ul>
+              <a class="btn btn--dark btn--full" href="https://ecudemo416488.cafe24.com/" target="_blank" rel="noopener noreferrer">라이브 데모 보기 <span class="ext" aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="skin-card" data-tags="premium pet" data-status="sale">
+            <div class="skin-thumb">
+              <img src="assets/thumbs/paws.jpg" alt="BEJENNY Paws 스킨 데모 메인 화면" width="800" height="500" loading="lazy" />
+              <span class="badge badge--sale">판매중</span>
+              <span class="line-tag">PREMIUM</span>
+            </div>
+            <div class="skin-body">
+              <div class="skin-meta"><span class="cat">반려동물</span><span class="code">PTMD884503</span></div>
+              <h3>BEJENNY Paws</h3>
+              <p class="skin-price">220,000원 <span class="price-note">기본 세팅 260,000원 옵션</span></p>
+              <ul class="skin-features">
+                <li>파스텔 그린 펫 무드</li>
+                <li>간식 · 용품 카테고리</li>
+                <li>후기 · 루틴 섹션</li>
+              </ul>
+              <a class="btn btn--dark btn--full" href="https://ecudemo416489.cafe24.com/" target="_blank" rel="noopener noreferrer">라이브 데모 보기 <span class="ext" aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="skin-card" data-tags="premium fashion" data-status="sale">
+            <div class="skin-thumb">
+              <img src="assets/thumbs/select.jpg" alt="BEJENNY Select 스킨 데모 메인 화면" width="800" height="500" loading="lazy" />
+              <span class="badge badge--sale">판매중</span>
+              <span class="line-tag">PREMIUM</span>
+            </div>
+            <div class="skin-body">
+              <div class="skin-meta"><span class="cat">종합 쇼핑몰</span><span class="code">PTMD884339</span></div>
+              <h3>BEJENNY Select</h3>
+              <p class="skin-price">220,000원 <span class="price-note">기본 세팅 260,000원 옵션</span></p>
+              <ul class="skin-features">
+                <li>대형몰 메가 메뉴</li>
+                <li>3단 프로모션 배너</li>
+                <li>다품종 카테고리 대응</li>
+              </ul>
+              <a class="btn btn--dark btn--full" href="https://ecudemo416490.cafe24.com/" target="_blank" rel="noopener noreferrer">라이브 데모 보기 <span class="ext" aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <!-- ===== LIGHT 01~06 ===== -->
+          <article class="skin-card" data-tags="light fashion" data-status="sale">
+            <div class="skin-thumb">
+              <img src="assets/thumbs/light01.jpg" alt="BEJENNY Light 01 스킨 데모 메인 화면" width="800" height="500" loading="lazy" />
+              <span class="badge badge--sale">판매중</span>
+              <span class="line-tag">LIGHT</span>
+            </div>
+            <div class="skin-body">
+              <div class="skin-meta"><span class="cat">패션 &amp; 뷰티</span><span class="code">PTMD884704</span></div>
+              <h3>BEJENNY Light 01</h3>
+              <p class="skin-price">200,000원 <span class="price-note">즉시 사용형 · 단순 복사</span></p>
+              <ul class="skin-features">
+                <li>제로 커스텀 JS · 순수 CSS</li>
+                <li>Shop the Look 번호 핀 룩북</li>
+                <li>9:16 릴스 · 3무드 프리셋</li>
+              </ul>
+              <a class="btn btn--dark btn--full" href="https://ecudemo409879.cafe24.com/" target="_blank" rel="noopener noreferrer">라이브 데모 보기 <span class="ext" aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="skin-card" data-tags="light food" data-status="sale">
+            <div class="skin-thumb">
+              <img src="assets/thumbs/light02.jpg" alt="BEJENNY Light 02 스킨 데모 메인 화면" width="800" height="500" loading="lazy" />
+              <span class="badge badge--sale">판매중</span>
+              <span class="line-tag">LIGHT</span>
+            </div>
+            <div class="skin-body">
+              <div class="skin-meta"><span class="cat">푸드 · 디저트 · 카페</span><span class="code">PTMD884854</span></div>
+              <h3>BEJENNY Light 02</h3>
+              <p class="skin-price">200,000원 <span class="price-note">즉시 사용형 · 단순 복사</span></p>
+              <ul class="skin-features">
+                <li>테이스팅 노트 게이지</li>
+                <li>선물세트 구성 카드</li>
+                <li>웜 크림 · 에스프레소 3무드</li>
+              </ul>
+              <a class="btn btn--dark btn--full" href="https://ecudemo416973.cafe24.com/" target="_blank" rel="noopener noreferrer">라이브 데모 보기 <span class="ext" aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="skin-card" data-tags="light living" data-status="sale">
+            <div class="skin-thumb">
+              <img src="assets/thumbs/light03.jpg" alt="BEJENNY Light 03 스킨 데모 메인 화면" width="800" height="500" loading="lazy" />
+              <span class="badge badge--sale">판매중</span>
+              <span class="line-tag">LIGHT</span>
+            </div>
+            <div class="skin-body">
+              <div class="skin-meta"><span class="cat">리빙 · 인테리어</span><span class="code">PTMD884884</span></div>
+              <h3>BEJENNY Light 03</h3>
+              <p class="skin-price">200,000원 <span class="price-note">즉시 사용형 · 단순 복사</span></p>
+              <ul class="skin-features">
+                <li>라운드 벤토 UI</li>
+                <li>Shop the Room 공간 핀</li>
+                <li>Tone &amp; Material 가이드</li>
+              </ul>
+              <a class="btn btn--dark btn--full" href="https://ecudemo416977.cafe24.com/" target="_blank" rel="noopener noreferrer">라이브 데모 보기 <span class="ext" aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="skin-card" data-tags="light fashion" data-status="sale">
+            <div class="skin-thumb">
+              <img src="assets/thumbs/light04.jpg" alt="BEJENNY Light 04 스킨 데모 메인 화면" width="800" height="500" loading="lazy" />
+              <span class="badge badge--sale">판매중</span>
+              <span class="line-tag">LIGHT</span>
+            </div>
+            <div class="skin-body">
+              <div class="skin-meta"><span class="cat">뷰티 · 스킨케어</span><span class="code">PTMD884916</span></div>
+              <h3>BEJENNY Light 04</h3>
+              <p class="skin-price">200,000원 <span class="price-note">즉시 사용형 · 단순 복사</span></p>
+              <ul class="skin-features">
+                <li>클리니컬 랩 무드</li>
+                <li>AM / PM 3스텝 루틴 스위처</li>
+                <li>피부타입 비교 매트릭스</li>
+              </ul>
+              <a class="btn btn--dark btn--full" href="https://ecudemo417068.cafe24.com/" target="_blank" rel="noopener noreferrer">라이브 데모 보기 <span class="ext" aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="skin-card" data-tags="light pet" data-status="soon">
+            <div class="skin-thumb">
+              <img src="assets/thumbs/light05.jpg" alt="BEJENNY Light 05 펫 스킨 데모 메인 화면" width="800" height="500" loading="lazy" />
+              <span class="badge badge--soon">출시 예정</span>
+              <span class="line-tag">LIGHT</span>
+            </div>
+            <div class="skin-body">
+              <div class="skin-meta"><span class="cat">펫 · 반려동물</span><span class="code">PTMD884954</span></div>
+              <h3>BEJENNY Light 05</h3>
+              <p class="skin-price">200,000원 <span class="price-note">출시 예정 · 심사 신청 전</span></p>
+              <ul class="skin-features">
+                <li>웜 오트밀 · 소프트 세이지 3무드</li>
+                <li>사이즈 · 급여량 추천 표</li>
+                <li>알러지 프리 아이콘 바</li>
+              </ul>
+              <a class="btn btn--dark btn--full" href="https://ecudemo417121.cafe24.com/" target="_blank" rel="noopener noreferrer">라이브 데모 보기 <span class="ext" aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="skin-card" data-tags="light fashion" data-status="soon">
+            <div class="skin-thumb">
+              <img src="assets/thumbs/light06.jpg" alt="BEJENNY Light 06 주얼리 스킨 데모 메인 화면" width="800" height="500" loading="lazy" />
+              <span class="badge badge--soon">출시 예정</span>
+              <span class="line-tag">LIGHT</span>
+            </div>
+            <div class="skin-body">
+              <div class="skin-meta"><span class="cat">주얼리 · 패션잡화</span><span class="code">PTMD884968</span></div>
+              <h3>BEJENNY Light 06</h3>
+              <p class="skin-price">200,000원 <span class="price-note">출시 예정 · 심사 신청 전</span></p>
+              <ul class="skin-features">
+                <li>AppKit v2.5 앱형 UI · 하단 탭바</li>
+                <li>착용 사이즈 &amp; 기장 가이드</li>
+                <li>기프트 패키지 미리보기</li>
+              </ul>
+              <a class="btn btn--dark btn--full" href="https://ecudemo417126.cafe24.com/" target="_blank" rel="noopener noreferrer">라이브 데모 보기 <span class="ext" aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <!-- ===== GLOBAL EN ===== -->
+          <article class="skin-card" data-tags="global fashion" data-status="soon">
+            <div class="skin-thumb">
+              <img src="assets/thumbs/global.jpg" alt="BEJENNY Studio EN 글로벌 스킨 데모 화면" width="800" height="500" loading="lazy" />
+              <span class="badge badge--soon">준비중</span>
+              <span class="line-tag">GLOBAL</span>
+            </div>
+            <div class="skin-body">
+              <div class="skin-meta"><span class="cat">글로벌 (영문)</span><span class="code">PTMD0049065</span></div>
+              <h3>BEJENNY Studio EN</h3>
+              <p class="skin-price">글로벌 준비 중 <span class="price-note">무료 임시저장 · 유료 전환 준비</span></p>
+              <ul class="skin-features">
+                <li>영문 풀 커스텀 (Global)</li>
+                <li>AI Concierge 스타일링</li>
+                <li>PayPal 결제 연동 준비</li>
+              </ul>
+              <a class="btn btn--dark btn--full" href="https://ecgdemous2386.cafe24shop.com/" target="_blank" rel="noopener noreferrer">라이브 데모 보기 <span class="ext" aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== COMPARE ============================== -->
+    <section class="section section--sub" id="compare" aria-labelledby="compareTitle">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">LINE-UP COMPARE</p>
+            <h2 id="compareTitle">내 상황에 맞는<br />구매 방식을 골라보세요</h2>
+          </div>
+          <p class="section-desc">라이트(즉시 사용형)부터 1:1 맞춤 제작까지. 모든 가격은 VAT 포함 기준입니다.</p>
+        </div>
+
+        <div class="compare-wrap">
+          <table class="compare-table">
+            <caption class="sr-only">라이트, 프리미엄 단순복사, 프리미엄 기본 세팅, 1:1 맞춤 제작 서비스 비교표</caption>
+            <thead>
+              <tr>
+                <th scope="col" class="row-head">구분</th>
+                <th scope="col">
+                  <span class="plan-name">라이트</span>
+                  <span class="plan-price">20만 원</span>
+                </th>
+                <th scope="col">
+                  <span class="plan-name">프리미엄 단순복사</span>
+                  <span class="plan-price">22만 원</span>
+                </th>
+                <th scope="col" class="is-featured">
+                  <span class="rec-tag">추천</span>
+                  <span class="plan-name">프리미엄 기본 세팅</span>
+                  <span class="plan-price">26만 원 · 2일</span>
+                </th>
+                <th scope="col">
+                  <span class="plan-name">1:1 맞춤 제작</span>
+                  <span class="plan-price">별도 견적</span>
+                </th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row" class="row-head">라인</th>
+                <td>Light 01~06</td>
+                <td>프리미엄 9종</td>
+                <td class="is-featured">프리미엄 9종</td>
+                <td>브랜드 전용 신규</td>
+              </tr>
+              <tr>
+                <th scope="row" class="row-head">가격</th>
+                <td><strong>200,000원</strong></td>
+                <td><strong>220,000원</strong></td>
+                <td class="is-featured"><strong>260,000원</strong></td>
+                <td>범위 협의</td>
+              </tr>
+              <tr>
+                <th scope="row" class="row-head">스킨 방식</th>
+                <td>제로 커스텀 JS · 순수 CSS 표준 모듈</td>
+                <td>화보형 프리미엄 디자인</td>
+                <td class="is-featured">화보형 프리미엄 디자인</td>
+                <td>기획 · UI/UX · 퍼블리싱 전체</td>
+              </tr>
+              <tr>
+                <th scope="row" class="row-head">카페24 적용</th>
+                <td>셀프 적용 가이드 제공</td>
+                <td>디자인 복사 (셀프)</td>
+                <td class="is-featured">세팅 대행 · 작업 2일</td>
+                <td>적용까지 전체 대행</td>
+              </tr>
+              <tr>
+                <th scope="row" class="row-head">문구 · 이미지 수정</th>
+                <td>관리자에서 클릭 교체</td>
+                <td>관리자에서 클릭 교체</td>
+                <td class="is-featured">관리자 클릭 교체 + 1회 보정</td>
+                <td>자유 협의</td>
+              </tr>
+              <tr>
+                <th scope="row" class="row-head">납기</th>
+                <td>구매 즉시</td>
+                <td>구매 즉시</td>
+                <td class="is-featured">2일 이내</td>
+                <td>1~3주 (범위 협의)</td>
+              </tr>
+              <tr>
+                <th scope="row" class="row-head">이런 분께</th>
+                <td>예산을 아끼고 바로 오픈</td>
+                <td>디자인만 필요할 때</td>
+                <td class="is-featured">빠르고 안전하게 오픈</td>
+                <td>개별 기능 · 브랜딩</td>
+              </tr>
+              <tr class="cta-row">
+                <th scope="row" class="row-head">문의</th>
+                <td><button class="btn btn--ghost btn--sm" type="button" data-open-inquiry="스킨 구매·세팅" data-prefill-skin="BEJENNY Light 01">라이트 문의</button></td>
+                <td><button class="btn btn--ghost btn--sm" type="button" data-open-inquiry="스킨 구매·세팅" data-prefill-budget="20만 ~ 30만 원">단순복사 문의</button></td>
+                <td class="is-featured"><button class="btn btn--primary btn--sm" type="button" data-open-inquiry="스킨 구매·세팅" data-prefill-budget="20만 ~ 30만 원">기본 세팅 문의</button></td>
+                <td><button class="btn btn--ghost btn--sm" type="button" data-open-inquiry="맞춤 제작" data-prefill-budget="50만 원 이상">맞춤 제작 문의</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="scroll-hint">← 좌우로 넘겨서 비교해 보세요 →</p>
+      </div>
+    </section>
+
+    <!-- ============================== GUIDE ============================== -->
+    <section class="section" id="guide" aria-labelledby="guideTitle">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">HOW IT WORKS</p>
+            <h2 id="guideTitle">구매 후 3단계,<br />그대로 오픈하세요</h2>
+          </div>
+          <p class="section-desc">HTML을 열 필요 없습니다. 카페24 스마트디자인 <strong>‘화면보기’</strong>에서 클릭으로 문구와 이미지만 교체하면 됩니다.</p>
+        </div>
+
+        <ol class="guide-grid">
+          <li class="guide-card">
+            <span class="guide-no">01</span>
+            <div class="guide-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M4 19h16"/></svg>
+            </div>
+            <h3>구매 · 적용</h3>
+            <p>카페24 디자인센터에서 스킨을 구매한 뒤 내 쇼핑몰에 적용합니다. 기본 세팅 옵션을 선택하면 업로드와 대표 디자인 설정까지 대행합니다.</p>
+            <div class="guide-tags"><span>즉시 다운로드</span><span>세팅 대행 선택</span></div>
+          </li>
+          <li class="guide-card">
+            <span class="guide-no">02</span>
+            <div class="guide-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4L19 9l-4-4L4 16v4Z"/><path d="m13.5 6.5 4 4"/><path d="M14 20h6"/></svg>
+            </div>
+            <h3>문구 · 이미지 클릭 교체</h3>
+            <p>카페24 관리자 → 디자인 → 스마트디자인 편집창에서 ‘화면보기’를 누르고, 바꾸고 싶은 문구나 이미지를 클릭해 내 상품명·사진으로 바꿉니다.</p>
+            <div class="guide-tags"><span>코드 0줄</span><span>상품 · 배너 교체</span></div>
+          </li>
+          <li class="guide-card">
+            <span class="guide-no">03</span>
+            <div class="guide-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 10 17l9-10"/></svg>
+            </div>
+            <h3>바로 오픈!</h3>
+            <p>결제·배송 설정과 도메인을 확인한 뒤 오픈합니다. 구매 후 사소한 CSS 문의는 제작문의 게시판에서 스킨명과 함께 남겨 주세요.</p>
+            <div class="guide-tags"><span>도메인 연결</span><span>오픈 체크리스트</span></div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============================== BOARD ============================== -->
+    <section class="section section--sub" id="board" aria-labelledby="boardTitle">
+      <div class="container">
+        <div class="section-head board-head">
+          <div>
+            <p class="eyebrow">INQUIRY BOARD</p>
+            <h2 id="boardTitle">제작문의 게시판</h2>
+            <p class="section-desc">스킨 구매 · 기본 세팅 · 맞춤 제작 · 기능 문의를 남겨 주세요. 확인 후 순서대로 답변드립니다.</p>
+          </div>
+          <button class="btn btn--primary board-write-btn" id="openWriteBtn" type="button">
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+            글쓰기
+          </button>
+        </div>
+
+        <div class="board-toolbar">
+          <div class="search-box">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input id="boardSearch" type="search" placeholder="제목 · 내용 · 작성자 검색" aria-label="문의 검색" autocomplete="off" />
+          </div>
+          <div class="chip-row chip-row--sm" id="typeChips" role="group" aria-label="문의 유형 필터">
+            <button class="chip chip--sm is-active" type="button" data-type="전체" aria-pressed="true">전체</button>
+            <button class="chip chip--sm" type="button" data-type="스킨 구매·세팅" aria-pressed="false">스킨 구매·세팅</button>
+            <button class="chip chip--sm" type="button" data-type="맞춤 제작" aria-pressed="false">맞춤 제작</button>
+            <button class="chip chip--sm" type="button" data-type="기능 문의" aria-pressed="false">기능 문의</button>
+            <button class="chip chip--sm" type="button" data-type="기타" aria-pressed="false">기타</button>
+          </div>
+        </div>
+
+        <div class="board-list">
+          <div class="board-row board-row--head" aria-hidden="true">
+            <span class="c-no">번호</span>
+            <span class="c-type">유형</span>
+            <span class="c-title">제목</span>
+            <span class="c-author">작성자</span>
+            <span class="c-date">작성일</span>
+            <span class="c-status">상태</span>
+          </div>
+          <div id="boardRows" aria-live="polite"></div>
+        </div>
+
+        <div class="board-foot">
+          <span class="demo-badge" id="modeBadge"><span class="demo-dot" aria-hidden="true"></span><span id="modeBadgeText">프런트엔드 초안 · localStorage 데모</span></span>
+          <span class="board-total" id="boardTotal"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== FAQ ============================== -->
+    <section class="section" id="faq" aria-labelledby="faqTitle">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">FAQ</p>
+            <h2 id="faqTitle">자주 묻는 질문</h2>
+          </div>
+          <p class="section-desc">궁금한 점이 해결되지 않으면 제작문의 게시판에 남겨 주세요.</p>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>스킨 설치는 어떻게 하나요?<span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-answer">
+              <p>결제 후 받은 스킨 파일을 카페24 관리자 → 디자인 → 스마트디자인 편집창에 업로드하고 대표 디자인으로 설정하면 됩니다. 설치가 어렵다면 <strong>프리미엄 기본 세팅(26만 원 · 작업 2일)</strong> 옵션을 선택해 주세요. 업로드부터 대표 디자인 설정까지 대행해 드립니다.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>1도메인 1라이선스인가요?<span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-answer">
+              <p>네. 스킨 1개 구매 시 쇼핑몰 도메인 1개에 적용할 수 있습니다. 같은 운영사라도 도메인(쇼핑몰)이 다르면 각각 구매해 주셔야 하며, 추가 도메인 구매는 제작문의로 별도 안내드립니다.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>세금계산서 발행이 가능한가요?<span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-answer">
+              <p>가능합니다. 결제 후 사업자등록증과 발급 정보(상호 · 사업자등록번호 · 대표자 · 이메일)를 제작문의 게시판에 남겨 주시면 세금계산서를 발행해 드립니다. 현금영수증 발행도 지원합니다.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>수정 · 환불 정책이 궁금해요.<span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-answer">
+              <p>디지털 파일 상품 특성상 적용(다운로드) 후에는 단순 변심에 의한 환불이 어렵습니다. 구매 전 라이브 데모로 꼭 확인해 주세요. 구매한 스킨의 기본적인 오류(CSS 깨짐 등)는 무상으로 수정해 드리며, 정책 전체는 카페24 디자인센터의 환불 규정을 따릅니다.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>맞춤 제작 기간은 얼마나 걸리나요?<span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-answer">
+              <p>기본 세팅은 2일 이내에 완료됩니다. 1:1 맞춤 제작은 범위에 따라 1~3주 정도 걸리며, 상세페이지 추가 · 기능 개발 · 브랜딩이 포함되면 별도 견적과 일정을 안내드립니다.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>코드를 몰라도 문구와 이미지를 바꿀 수 있나요?<span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-answer">
+              <p>네. 카페24 스마트디자인 ‘화면보기’에서 바꾸고 싶은 문구나 이미지를 클릭해 바로 수정하는 구조입니다. 상품명 · 가격 · 이미지는 상품 관리에서 바꾸면 스킨 전체에 자동으로 반영됩니다.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>라이트와 프리미엄은 무엇이 다른가요?<span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-answer">
+              <p>라이트는 커스텀 JS 없이 순수 CSS와 카페24 표준 모듈만으로 만든 즉시 사용형 라인으로 수정이 가장 간편합니다(20만 원). 프리미엄은 화보형 히어로 · 인터랙션 · 룩북 등 브랜드 무드를 강하게 담은 9종 라인입니다(22만 원, 기본 세팅 시 26만 원).</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>비밀글로 문의하면 개인정보는 어떻게 관리되나요?<span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-answer">
+              <p>비밀글은 목록에 제목 · 작성자(마스킹) · 상태만 표시되며, 내용과 연락처는 비밀번호로 확인한 뒤에만 볼 수 있습니다. 연락처와 비밀번호는 목록 · 검색에 노출되지 않습니다.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================== FOOTER ============================== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="logo logo--light" href="#top" aria-label="BEJENNY Studio 홈으로">
+          <span class="logo-word">BEJENNY</span><span class="logo-sub">STUDIO</span>
+        </a>
+        <p class="footer-tagline">카페24 쇼핑몰을 위한 프리미엄 · 라이트 스킨 스튜디오.<br />코드 수정 0줄, 관리자에서 바로 쓰는 디자인을 만듭니다.</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>메뉴</h3>
+        <ul class="footer-links">
+          <li><a href="#showroom">스킨 쇼룸</a></li>
+          <li><a href="#compare">라인 비교</a></li>
+          <li><a href="#guide">수정 가이드</a></li>
+          <li><a href="#board">제작문의</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>사업자 정보 <span class="placeholder-tag">예시</span></h3>
+        <ul class="footer-info">
+          <li>상호 <strong>제이팩토리</strong></li>
+          <li>대표 00000</li>
+          <li>사업자등록번호 123-45-67890</li>
+          <li>통신판매업신고 제2026-서울강남-0000호</li>
+          <li>서울특별시 강남구 테헤란로 123</li>
+          <li>이메일 hello@bejenny-studio.example</li>
+          <li>전화 02-0000-0000</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© 2026 BEJENNY Studio. All rights reserved.</p>
+      <p class="footer-note">※ 전화 · 사업자등록번호 · 이메일은 오픈 전 실제 정보로 교체해 주세요.</p>
+    </div>
+  </footer>
+
+  <!-- ============================== WRITE MODAL ============================== -->
+  <div class="modal-backdrop" id="writeModal" hidden>
+    <div class="modal modal--wide" role="dialog" aria-modal="true" aria-labelledby="writeTitle">
+      <div class="modal-head">
+        <div>
+          <p class="eyebrow">WRITE INQUIRY</p>
+          <h3 id="writeTitle">제작문의 남기기</h3>
+        </div>
+        <button class="modal-close" type="button" data-close-modal aria-label="닫기">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+
+      <form id="writeForm" class="write-form" novalidate>
+        <div class="form-grid">
+          <label class="field">
+            <span>유형 <em>*</em></span>
+            <select id="fType" name="type" required>
+              <option value="스킨 구매·세팅">스킨 구매·세팅</option>
+              <option value="맞춤 제작">맞춤 제작</option>
+              <option value="기능 문의">기능 문의</option>
+              <option value="기타">기타</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>작성자 <em>*</em></span>
+            <input id="fAuthor" name="author" type="text" maxlength="20" placeholder="홍길동" autocomplete="name" required />
+          </label>
+          <label class="field">
+            <span>연락처 / 이메일 <em>*</em></span>
+            <input id="fContact" name="contact" type="text" maxlength="60" placeholder="010-0000-0000 또는 email@example.com" required />
+          </label>
+          <label class="field">
+            <span>관심 스킨</span>
+            <select id="fSkin" name="skin">
+              <option value="">아직 정하지 않았어요</option>
+              <option value="BEJENNY Studio">BEJENNY Studio (프리미엄)</option>
+              <option value="BEJENNY Pure">BEJENNY Pure (프리미엄)</option>
+              <option value="BEJENNY Maison">BEJENNY Maison (프리미엄)</option>
+              <option value="BEJENNY Volt">BEJENNY Volt (프리미엄)</option>
+              <option value="BEJENNY Roast">BEJENNY Roast (프리미엄)</option>
+              <option value="BEJENNY Ridge">BEJENNY Ridge (프리미엄)</option>
+              <option value="BEJENNY Lumière">BEJENNY Lumière (프리미엄)</option>
+              <option value="BEJENNY Paws">BEJENNY Paws (프리미엄)</option>
+              <option value="BEJENNY Select">BEJENNY Select (프리미엄)</option>
+              <option value="BEJENNY Light 01">BEJENNY Light 01 (라이트)</option>
+              <option value="BEJENNY Light 02">BEJENNY Light 02 (라이트)</option>
+              <option value="BEJENNY Light 03">BEJENNY Light 03 (라이트)</option>
+              <option value="BEJENNY Light 04">BEJENNY Light 04 (라이트)</option>
+              <option value="BEJENNY Light 05">BEJENNY Light 05 (라이트)</option>
+              <option value="BEJENNY Light 06">BEJENNY Light 06 (라이트)</option>
+              <option value="BEJENNY Studio EN">BEJENNY Studio EN (글로벌)</option>
+              <option value="기타 / 직접 상담">기타 · 직접 상담</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>예상 예산</span>
+            <select id="fBudget" name="budget">
+              <option value="미정">아직 미정</option>
+              <option value="20만 원대">20만 원대 (라이트)</option>
+              <option value="20만 ~ 30만 원">20만 ~ 30만 원 (프리미엄 · 기본 세팅)</option>
+              <option value="30만 ~ 50만 원">30만 ~ 50만 원 (간단 맞춤)</option>
+              <option value="50만 원 이상">50만 원 이상 (1:1 맞춤 제작)</option>
+            </select>
+          </label>
+          <label class="field field--full">
+            <span>제목 <em>*</em></span>
+            <input id="fTitle" name="title" type="text" maxlength="60" placeholder="예) Light 01 기본 세팅 옵션 문의드립니다" required />
+          </label>
+          <label class="field field--full">
+            <span>내용 <em>*</em></span>
+            <textarea id="fContent" name="content" rows="5" maxlength="1000" placeholder="업종 · 쇼핑몰 주소 · 원하시는 수정 범위를 적어 주시면 더 빠르게 안내드립니다." required></textarea>
+          </label>
+        </div>
+
+        <div class="secret-row">
+          <label class="check">
+            <input type="checkbox" id="fSecret" />
+            <span>비밀글로 작성</span>
+          </label>
+          <label class="field field--pw" id="pwField" hidden>
+            <span>비밀번호 <em>*</em></span>
+            <input id="fPw" type="password" minlength="4" maxlength="20" placeholder="4자리 이상" autocomplete="new-password" />
+          </label>
+        </div>
+
+        <p class="form-error" id="writeError" role="alert" hidden></p>
+        <p class="form-note">연락처와 비밀번호는 목록에 표시되지 않으며, 비밀글은 비밀번호를 확인한 뒤에만 내용이 보입니다.</p>
+
+        <div class="modal-actions">
+          <button class="btn btn--ghost" type="button" data-close-modal>취소</button>
+          <button class="btn btn--primary" id="writeSubmit" type="submit">문의 등록하기</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ============================== DETAIL MODAL ============================== -->
+  <div class="modal-backdrop" id="detailModal" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="detailTitle">
+      <div class="modal-head">
+        <div>
+          <p class="eyebrow">INQUIRY</p>
+          <span class="detail-no" id="detailNo"></span>
+        </div>
+        <button class="modal-close" type="button" data-close-modal aria-label="닫기">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+      <div class="detail-body" id="detailBody"></div>
+    </div>
+  </div>
+
+  <!-- ============================== PASSWORD MODAL ============================== -->
+  <div class="modal-backdrop" id="pwModal" hidden>
+    <div class="modal modal--sm" role="dialog" aria-modal="true" aria-labelledby="pwTitle">
+      <div class="modal-head">
+        <div>
+          <p class="eyebrow">PRIVATE POST</p>
+          <h3 id="pwTitle">비밀글 확인</h3>
+        </div>
+        <button class="modal-close" type="button" data-close-modal aria-label="닫기">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+      <p class="pw-desc">비밀글로 작성된 문의입니다. 작성하실 때 입력한 비밀번호를 입력해 주세요.</p>
+      <p class="demo-hint" id="pwDemoHint">데모 안내: 예시 비밀글의 비밀번호는 <strong>1234</strong>입니다.</p>
+      <form id="pwForm" novalidate>
+        <label class="field">
+          <span>비밀번호</span>
+          <input type="password" id="pwInput" maxlength="20" placeholder="비밀번호를 입력하세요" autocomplete="off" required />
+        </label>
+        <p class="form-error" id="pwError" role="alert" hidden></p>
+        <div class="modal-actions">
+          <button class="btn btn--ghost" type="button" data-close-modal>취소</button>
+          <button class="btn btn--primary" type="submit" id="pwSubmit">확인</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
