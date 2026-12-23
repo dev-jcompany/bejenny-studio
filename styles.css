@@ -1036,8 +1036,9 @@ ul, ol { padding: 0; list-style: none; }
 }
 .footer-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.4fr) minmax(0, 0.7fr) minmax(0, 1.1fr);
+  grid-template-columns: minmax(0, 1fr) auto;
   gap: 40px;
+  align-items: start;
 }
 .logo--light .logo-word { color: #FAF9F6; }
 .logo--light .logo-sub { color: var(--sand); }
@@ -1063,20 +1064,6 @@ ul, ol { padding: 0; list-style: none; }
   transition: color 0.15s ease;
 }
 .footer-links a:hover { color: #fff; }
-.footer-info { display: flex; flex-direction: column; gap: 5px; font-size: 12.5px; line-height: 1.7; color: #9A9389; }
-.footer-info strong { color: #DCD6CC; font-weight: 600; }
-.placeholder-tag {
-  display: inline-block;
-  margin-left: 4px;
-  padding: 2px 6px;
-  border-radius: 6px;
-  background: rgba(154, 123, 86, 0.24);
-  color: #CDB08A;
-  font-size: 10px;
-  font-weight: 700;
-  letter-spacing: 0.04em;
-  text-transform: none;
-}
 .footer-bottom {
   display: flex;
   flex-wrap: wrap;
@@ -1088,7 +1075,6 @@ ul, ol { padding: 0; list-style: none; }
   font-size: 11.5px;
   color: #7E786F;
 }
-.footer-note { color: #6F6A62; }
 
 /* ============================== MODALS ============================== */
 .modal-backdrop {
